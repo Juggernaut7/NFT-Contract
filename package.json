@@ -1,0 +1,41 @@
+{
+  "name": "nft-project",
+  "version": "1.0.0",
+  "description": "ERC721 NFT Project using OpenZeppelin and Hardhat",
+  "main": "index.js",
+  "scripts": {
+    "compile": "hardhat compile",
+    "test": "hardhat test",
+    "deploy:sepolia": "hardhat run scripts/deploy.ts --network sepolia",
+    "deploy:mumbai": "hardhat run scripts/deploy.ts --network mumbai",
+    "node": "hardhat node",
+    "mint": "hardhat run scripts/interactions/mint.ts",
+    "transfer": "hardhat run scripts/interactions/transfer.ts",
+    "query": "hardhat run scripts/interactions/query.ts",
+    "fix-baseuri": "hardhat run scripts/fix-metadata.ts"
+  },
+  "keywords": [
+    "NFT",
+    "ERC721",
+    "OpenZeppelin",
+    "Hardhat"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^4.0.0",
+    "@nomicfoundation/hardhat-verify": "^2.0.0",
+    "@typechain/ethers-v6": "^0.5.1",
+    "@typechain/hardhat": "^9.1.0",
+    "hardhat": "^2.19.0",
+    "typescript": "^5.3.3",
+    "ts-node": "^10.9.2"
+  },
+  "dependencies": {
+    "@openzeppelin/contracts": "^5.0.0",
+    "dotenv": "^16.3.1",
+    "axios": "^1.6.2",
+    "form-data": "^4.0.0"
+  }
+}
+

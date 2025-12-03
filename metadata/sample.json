@@ -1,0 +1,26 @@
+{
+  "name": "MyNFT #0",
+  "description": "This is a unique NFT from the MyNFT collection. Part of an ERC721 project built with OpenZeppelin and Hardhat.",
+  "image": "ipfs://bafkreibbcw3y53zxnoowzxaq46koxo7xcpx2ypc2apdl2jwwjxnk5un6fa",
+  "attributes": [
+    {
+      "trait_type": "Token ID",
+      "value": 0
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Generation",
+      "value": 1
+    },
+    {
+      "trait_type": "Collection",
+      "value": "MyNFT"
+    }
+  ],
+  "external_url": "https://testnet.rarible.com/",
+  "animation_url": ""
+}
+

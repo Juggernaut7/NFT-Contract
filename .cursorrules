@@ -1,0 +1,32 @@
+# Cursor Rules for NFT Project
+
+## Project Context
+This is an NFT project directory. Use this file to guide Cursor AI's behavior and understanding of the project.
+
+## Code Style
+- Use modern JavaScript/TypeScript best practices
+- Follow consistent naming conventions
+- Write clear, self-documenting code
+- Include comments for complex logic
+
+## File Structure
+- Organize code into logical modules
+- Keep components reusable and modular
+- Separate concerns (UI, logic, data)
+
+## Best Practices
+- Always validate user inputs
+- Handle errors gracefully
+- Use TypeScript for type safety when applicable
+- Follow security best practices for blockchain/NFT interactions
+
+## Dependencies
+- Prefer well-maintained, popular libraries
+- Document why specific dependencies are chosen
+- Keep dependencies up to date
+
+## Testing
+- Write tests for critical functionality
+- Test edge cases and error scenarios
+- Maintain good test coverage
+
